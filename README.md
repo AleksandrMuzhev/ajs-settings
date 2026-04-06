@@ -1,0 +1,1 @@
+[![Tests](https://github.com/AleksandrMuzhev/ajs-settings/actions/workflows/tests.yml/badge.svg)](https://github.com/AleksandrMuzhev/ajs-settings/actions/workflows/tests.yml)
